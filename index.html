@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VoltRide eBikes</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0b0f14;
+    color:white;
+}
+
+/* NAV */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    background:rgba(0,0,0,0.85);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.logo{
+    color:#00ffcc;
+    font-weight:700;
+    font-size:1.4rem;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+nav a:hover{
+    color:#00ffcc;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+    background:
+    linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.8)),
+    url('https://images.unsplash.com/photo-1500534314209-a25ddb2bd429');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:3.5rem;
+    color:#00ffcc;
+}
+
+.hero p{
+    max-width:600px;
+    margin:20px auto;
+    color:#ccc;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 30px;
+    background:#00ffcc;
+    color:black;
+    font-weight:700;
+    border-radius:30px;
+    text-decoration:none;
+}
+
+/* SECTIONS */
+section{
+    padding:100px 8%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.title h2{
+    font-size:2.5rem;
+    color:#00ffcc;
+}
+
+/* PRODUCTS */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#121a22;
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.card h3{
+    color:#00ffcc;
+    margin-bottom:8px;
+}
+
+.price{
+    margin-top:10px;
+    font-weight:700;
+    font-size:1.2rem;
+    color:#fff;
+}
+
+/* CONTACT */
+.contact{
+    text-align:center;
+    color:#ccc;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    background:#070a0e;
+    color:#777;
+}
+
+@media(max-width:768px){
+    .hero h1{font-size:2.5rem;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">VoltRide eBikes</div>
+    <div>
+        <a href="#shop">Shop</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div>
+        <h1>Ride Electric. Ride Smart.</h1>
+        <p>Premium eBikes built for speed, power, and adventure.</p>
+        <a href="#shop" class="btn">Shop Now</a>
+    </div>
+</section>
+
+<section id="shop">
+    <div class="title">
+        <h2>Our eBikes</h2>
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1603787081207-362bcef7c144">
+            <div class="card-content">
+                <h3>CityVolt X1</h3>
+                <p>Perfect for daily commuting in the city.</p>
+                <div class="price">$1,199</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429">
+            <div class="card-content">
+                <h3>Mountain Beast M7</h3>
+                <p>Built for rough terrain and hills.</p>
+                <div class="price">$1,799</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1622149169486-275c6c3f0c8c">
+            <div class="card-content">
+                <h3>SpeedVolt S5</h3>
+                <p>High-speed performance for long rides.</p>
+                <div class="price">$2,299</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511994298241-608e28f14fde">
+            <div class="card-content">
+                <h3>EcoRide Lite</h3>
+                <p>Lightweight and efficient everyday bike.</p>
+                <div class="price">$999</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <div class="title">
+        <h2>Contact Us</h2>
+    </div>
+
+    <div class="contact">
+        <p>📍 Dallas, TX</p>
+        <p>📞 (123) 456-7890</p>
+        <p>📧 support@voltride.com</p>
+        <br>
+        <p>Mon–Sat | 9AM – 6PM</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 VoltRide eBikes • Power Your Ride
+</footer>
+
+</body>
+</html>
